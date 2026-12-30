@@ -7,6 +7,7 @@ cask "audiobook-forge" do
   desc "Turns folders of audio files into M4B audiobooks with chapters and covers"
   homepage "https://github.com/juanra/audiobook-forge-mac"
 
+  auto_updates true
   depends_on macos: :tahoe
 
   app "Audiobook Forge.app"
