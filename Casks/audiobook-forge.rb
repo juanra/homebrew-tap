@@ -1,6 +1,6 @@
 cask "audiobook-forge" do
   version "0.1.0"
-  sha256 "60a87b9977abaf20ac00506451a501e395051061c6714d10c0c49a376ed85510"
+  sha256 "03b6c3e5421570bfd0bc92fff0b2e74688cbab42f57190c564d359ba1313b67a"
 
   url "https://github.com/juanra/audiobook-forge-mac/releases/download/v#{version}/Audiobook-Forge-#{version}.zip"
   name "Audiobook Forge"
